@@ -1,6 +1,6 @@
 # Life Board — Game of Life for your GitHub profile
 
-**Live demo:** https://rubait.me/gameOfLife/
+**Live demo:** https://gameoflife.snowfox.live/
 
 Test Conway's Game of Life patterns on a 45×7 toroidal board shaped like a
 GitHub contribution graph, then export the result as an animated SVG you can
@@ -19,7 +19,7 @@ Life board on [my own profile](https://github.com/snowfox-rubait).
 
 ## Use it in your profile README
 
-1. Open the [live demo](https://rubait.me/gameOfLife/) and design a pattern
+1. Open the [live demo](https://gameoflife.snowfox.live/) and design a pattern
    that survives (gliders work well on the toroidal board).
 2. Generate and download the animated SVG.
 3. Commit it to your profile repo (the one named after your username), e.g.
